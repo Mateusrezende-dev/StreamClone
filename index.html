@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix</title>
+    <link rel="stylesheet" href="style.css">
+</head> 
+<body >
+    <header class="navbar"  id="navbar">
+        <img class="logo logo-hidden" src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg"
+                alt="Netflix">
+    </header>
+     <div id="intro">
+            <video class="intro-video" id="introVideo" autoplay muted playsinline preload="auto">
+          <source src="assets/abertura.mp4" type="video/mp4">
+          Seu navegador não suporta vídeo
+          </video>
+        </div>
+
+    <main class="main-hidden">
+        <section aria-label="Seleção de perfis">
+                <h1>Quem está assistindo?</h1>
+            <nav>
+                <ul>
+                    <li>
+                        <ol class="lista-perfis">
+                            <li class="perfil">
+                                <a href="catalogo/catalogo.html">
+                                    <img src="assets/perfil-1.png" alt="Um enigmático guardião do conhecimento oculto, envolto em símbolos ancestrais e mistérios do universo.">
+                                </a>
+                                <figcaption>Gustavo</figcaption>
+                            </li>
+                            <li class="perfil">
+                                <a href="catalogo/catalogo.html">
+                                    <img src="assets/perfil-2.png" alt="Mulher com óculos e casaco marrom olhando para frente, com fundo de campo aberto cheio de flores coloridas e céu claro.">
+                                </a>
+                                <figcaption>Juliana</figcaption>
+                            </li>
+                            <li class="perfil">
+                                <a href="catalogo/catalogo.html">
+                                    <img src="assets/perfil-3.png" alt="Um mago misterioso, rodeado de enigmas e segredos.">
+                                </a>
+                                <figcaption>Mateus</figcaption>
+                            </li>
+                            <li class="perfil">
+                                <a href="catalogo/catalogo.html">
+                                    <img src="assets/perfil-4.png" alt="Adolescente com óculos e cabelo preso em rabo de cavalo, usando uniforme escolar, cercada por flores e pétalas sob um céu azul claro.">
+                                </a>
+                                <figcaption>Maria</figcaption>
+                            </li>
+                        </ol>
+                    </li>
+                </ul>
+            </nav>
+        </section>
+    </main>
+
+    <script src="js/index.js"></script>
+</body>
+</html>
